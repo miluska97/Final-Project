@@ -1,0 +1,20 @@
+#-----------------------------------------------------------
+# Vivado v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Fri May  8 20:26:55 2026
+# Process ID: 18568
+# Current directory: C:/Xilinx/ECE_520/Sandbox/FIR_filter_soc_mh
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent23580 C:\Xilinx\ECE_520\Sandbox\FIR_filter_soc_mh\FIR_filter_soc_mh.xpr
+# Log file: C:/Xilinx/ECE_520/Sandbox/FIR_filter_soc_mh/vivado.log
+# Journal file: C:/Xilinx/ECE_520/Sandbox/FIR_filter_soc_mh\vivado.jou
+# Running On: LAPTOP-H152IQOM, OS: Windows, CPU Frequency: 2695 MHz, CPU Physical cores: 16, Host memory: 33552 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Xilinx/ECE_520/Sandbox/FIR_filter_soc_mh/FIR_filter_soc_mh.xpr
+open_bd_design {C:/Xilinx/ECE_520/Sandbox/FIR_filter_soc_mh/FIR_filter_soc_mh.srcs/sources_1/bd/FIR_filter_bd_mh/FIR_filter_bd_mh.bd}
+update_compile_order -fileset sources_1
+write_hw_platform -fixed -include_bit -force -file C:/Xilinx/ECE_520/Sandbox/FIR_filter_soc_mh/FIR_filter_bd_mh_wrapper.xsa
+write_hw_platform -fixed -include_bit -force -file {C:/your_project/design_1.xsa}
+write_hw_platform -fixed -include_bit -force -file C:/Xilinx/ECE_520/Sandbox/FIR_filter_soc_mh/FIR_filter_bd_mh_wrapper.xsa

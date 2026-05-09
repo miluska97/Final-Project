@@ -1,0 +1,29 @@
+20:43:24 **** Incremental Build of configuration Debug for project FIR_filter_app ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Xilinx/ECE_520/Sandbox/FIR_filter_soc_mh/FIR_filter_soc_vitis/FIR_filter_plat/export/FIR_filter_plat/sw/FIR_filter_plat/standalone_domain/bspinclude/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'print_led_state':
+../src/helloworld.c:38:9: warning: unused variable 'state' [-Wunused-variable]
+   38 |     u32 state  = (status & STATE_MASK) >> STATE_SHIFT;
+      |         ^~~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: FIR_filter_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/Xilinx/ECE_520/Sandbox/FIR_filter_soc_mh/FIR_filter_soc_vitis/FIR_filter_plat/export/FIR_filter_plat/sw/FIR_filter_plat/standalone_domain/bsplib/lib -o "FIR_filter_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: FIR_filter_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size FIR_filter_app.elf  |tee "FIR_filter_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  24981	   1144	  22568	  48693	   be35	FIR_filter_app.elf
+'Finished building: FIR_filter_app.elf.size'
+' '
+
+20:43:25 Build Finished (took 1s.49ms)
+

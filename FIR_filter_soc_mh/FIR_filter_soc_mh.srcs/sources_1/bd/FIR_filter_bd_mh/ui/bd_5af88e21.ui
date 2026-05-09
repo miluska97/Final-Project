@@ -1,0 +1,45 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.3256",
+   "Default View_TopLeft":"0,2",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 4 -x 1030 -y 420 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 4 -x 1030 -y 450 -defaultsOSRD
+preplace port btns_4bits -pg 1 -lvl 4 -x 1030 -y 280 -defaultsOSRD
+preplace port port-id_overflow_flag_0 -pg 1 -lvl 4 -x 1030 -y 110 -defaultsOSRD
+preplace port port-id_r_valid_0 -pg 1 -lvl 4 -x 1030 -y 80 -defaultsOSRD
+preplace port port-id_s_ready_0 -pg 1 -lvl 4 -x 1030 -y 20 -defaultsOSRD
+preplace portBus count_out_0 -pg 1 -lvl 4 -x 1030 -y 180 -defaultsOSRD
+preplace portBus r_out_0 -pg 1 -lvl 4 -x 1030 -y 50 -defaultsOSRD
+preplace portBus state_out_0 -pg 1 -lvl 4 -x 1030 -y 140 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 1 -x 210 -y 480 -defaultsOSRD
+preplace inst FIR_filter_0 -pg 1 -lvl 3 -x 860 -y 110 -defaultsOSRD
+preplace inst axi_gpio_0 -pg 1 -lvl 3 -x 860 -y 280 -defaultsOSRD
+preplace inst ps7_0_axi_periph -pg 1 -lvl 2 -x 570 -y 270 -defaultsOSRD
+preplace inst rst_ps7_0_50M -pg 1 -lvl 1 -x 210 -y 270 -defaultsOSRD
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 3 10 160 410 120 730
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 2 20 170 400
+preplace netloc rst_ps7_0_50M_peripheral_aresetn 1 1 2 430 130 710
+preplace netloc FIR_filter_0_count_out 1 3 1 1010J 160n
+preplace netloc FIR_filter_0_overflow_flag 1 3 1 990J 110n
+preplace netloc FIR_filter_0_r_out 1 3 1 1000J 50n
+preplace netloc FIR_filter_0_r_valid 1 3 1 1010J 80n
+preplace netloc FIR_filter_0_s_ready 1 3 1 990J 20n
+preplace netloc FIR_filter_0_state_out 1 3 1 NJ 140
+preplace netloc processing_system7_0_DDR 1 1 3 430J 420 NJ 420 NJ
+preplace netloc processing_system7_0_FIXED_IO 1 1 3 NJ 450 NJ 450 NJ
+preplace netloc axi_gpio_0_GPIO 1 3 1 NJ 280
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 1 420 190n
+preplace netloc ps7_0_axi_periph_M00_AXI 1 2 1 N 260
+preplace netloc ps7_0_axi_periph_M01_AXI 1 2 1 720 90n
+levelinfo -pg 1 -10 210 570 860 1030
+pagesize -pg 1 -db -bbox -sgen -10 -20 1190 600
+"
+}
+{
+   "da_axi4_cnt":"2",
+   "da_board_cnt":"1",
+   "da_ps7_cnt":"1"
+}
